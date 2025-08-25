@@ -40,6 +40,8 @@ android {
 }
 
 dependencies {
+    implementation(libs.usb.serial)
+    implementation(libs.jetpack.navigation)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)

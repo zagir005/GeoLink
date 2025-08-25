@@ -51,7 +51,7 @@ fun GeoLinkTheme(
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = MyTypographyx,
+        typography = MyTypography,
         content = content
     )
 }
